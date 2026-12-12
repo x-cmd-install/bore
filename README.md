@@ -38,22 +38,22 @@ Total: **670** lines of code across **15** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,667 · **Forks**: 540 · **Open issues**: 130 · **Contributors**: 21
+- **Stars**: 11,669 · **Forks**: 540 · **Open issues**: 129 · **Contributors**: 21
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 28 · **Open PRs**: 9 · **Closed issues**: 117 · **Open issues**: 13 · **Commits**: 68
+- **Releases**: 11 · **Merged PRs**: 28 · **Open PRs**: 9 · **Closed issues**: 117 · **Open issues**: 12 · **Commits**: 68
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 1 | 0 | 3 | 0 |
-| last60d | 2026-10-12 | 0 | 0 | 1 | 0 | 3 | 0 |
-| 90d | 2026-09-12 | 0 | 0 | 1 | 0 | 5 | 0 |
-| last180d | 2026-06-14 | 0 | 0 | 2 | 1 | 6 | 0 |
-| 360d | 2025-12-16 | 0 | 0 | 5 | 11 | 8 | 1 |
-| last720d | 2024-12-21 | 2 | 5 | 9 | 20 | 11 | 16 |
+| 30d | 2026-11-12 | 0 | 0 | 1 | 0 | 2 | 0 |
+| last60d | 2026-10-13 | 0 | 0 | 1 | 0 | 2 | 0 |
+| 90d | 2026-09-13 | 0 | 0 | 1 | 0 | 4 | 0 |
+| last180d | 2026-06-15 | 0 | 0 | 2 | 1 | 5 | 0 |
+| 360d | 2025-12-17 | 0 | 0 | 5 | 11 | 7 | 1 |
+| last720d | 2024-12-22 | 2 | 5 | 9 | 20 | 10 | 16 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for bore lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:22:20Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:14:00Z._
